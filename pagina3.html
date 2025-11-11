@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <title>Operaciones</title>
+    <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/1829/1829586.png" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+</head>
+<body class="page-ops">
+
+    <canvas id="particles"></canvas>
+
+    <header class="top">
+        <h1>🧮 Operaciones Interactivas 🧮</h1>
+        <h3 class="saludo">Calcula y aprende</h3>
+    </header>
+
+    <main class="contenido">
+        <section class="ops-intro">
+            <p>Ingresa solo números (enteros o decimales) para realizar operaciones básicas.</p>
+            <p class="nota">Si ingresas letras o símbolos, recibirás una advertencia.</p>
+        </section>
+
+        <table class="tabla-ops">
+            <tr>
+                <th>OPERACIÓN</th>
+                <th>DESCRIPCIÓN</th>
+                <th>BOTONES</th>
+            </tr>
+            <tr>
+                <td>Suma</td>
+                <td>Suma los dos números ingresados.</td>
+                <td><button class="boton" onclick="calcular('suma')">Calcular</button></td>
+            </tr>
+            <tr>
+                <td>División</td>
+                <td>Divide el primer número por el segundo.</td>
+                <td><button class="boton" onclick="calcular('division')">Calcular</button></td>
+            </tr>
+            <tr>
+                <td>Promedio</td>
+                <td>Calcula el promedio entre los dos números ingresados.</td>
+                <td><button class="boton" onclick="calcular('promedio')">Calcular</button></td>
+            </tr>
+            <tr>
+                <td>Mayor</td>
+                <td>Determina cuál de los dos números es mayor o si son iguales.</td>
+                <td><button class="boton" onclick="calcular('mayor')">Calcular</button></td>
+            </tr>
+        </table>
+
+        <div class="resultado-contenedor">
+            <p id="resultado" class="resultado">📊 Resultado: —</p>
+        </div>
+
+        <div class="botonera">
+            <button class="boton" onclick="location.href='index.html'">🏠 Inicio</button>
+            <button class="boton" onclick="location.href='pagina2.html'">🎨 Galería</button>
+        </div>
+    </main>
+
+    <footer class="pie">
+        <p>🌸 Creado por <strong>Luz Alvarenga</strong></p>
+        <p class="firma">“La matemática también puede ser elegante.”</p>
+    </footer>
+
+</body>
+</html>

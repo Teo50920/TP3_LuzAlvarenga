@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <title>Portal</title>
+    <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/1829/1829586.png" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+</head>
+<body class="page-main">
+
+    <canvas id="particles"></canvas>
+
+    <header class="top">
+        <h1 class="titulo">✨ Portal Interactivo y Elegante ✨</h1>
+        <h3 id="saludo" class="saludo">Bienvenido/a <span id="nombreUsuario"></span></h3>
+    </header>
+
+    <main class="contenido">
+        <section class="intro">
+            <p class="descripcion">
+                Bienvenido/a al portal: un recorrido entre arte, lógica y diseño.
+                Aquí encontrarás:
+            </p>
+            <ul class="lista-secciones">
+                <li><strong>Galería Animada:</strong> imágenes con animaciones y pequeñas historias visuales.</li>
+                <li><strong>Operaciones Interactivas:</strong> cálculos con validación y resultados en pantalla.</li>
+                <li><strong>Toques Creativos:</strong> animaciones sutiles, firma elegante y detalles únicos.</li>
+            </ul>
+
+            <div class="botonera">
+                <button class="boton" onclick="location.href='pagina2.html'">🎨 Ir a Galería</button>
+                <button class="boton" onclick="location.href='pagina3.html'">🧮 Ir a Operaciones</button>
+                <button class="boton" onclick="mostrarMensajeCierre()">🔒 Cerrar</button>
+            </div>
+        </section>
+
+        <section class="frase-aleatoria">
+            <p id="frase" class="frase"></p>
+        </section>
+    </main>
+
+    <footer class="pie">
+        <p>🌸 Creado con ♥ por <strong>Luz Alvarenga</strong></p>
+        <p class="firma">“El código también puede ser arte.”</p>
+    </footer>
+
+</body>
+</html>
